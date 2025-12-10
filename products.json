@@ -1,0 +1,45 @@
+[
+  {
+    "name": "iphone",
+    "price": 154,
+    "featured": true,
+    "company": "Apple"
+  },
+  {
+    "name": "iphone",
+    "price": 155,
+    "featured": true,
+    "company": "Apple"
+  },
+  {
+    "name": "iphone10",
+    "price": 1154,
+    "featured": true,
+    "company": "Apple"
+  },
+  {
+    "name": "watch",
+    "price": 204,
+    "company": "Apple"
+  },
+  {
+    "name": "watch10",
+    "price": 304,
+    "company": "Apple"
+  },
+  {
+  "name": "s20",
+  "price": 404,
+  "company": "Samsung"
+},
+{
+  "name": "dell gaming",
+  "price": 501,
+  "company": "Dell"
+},
+{
+  "name": "s20",
+  "price": 701,
+  "company": "Mi"
+}
+]
